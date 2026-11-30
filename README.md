@@ -1,1 +1,1 @@
-![Dog Snoop GIF](./snoop.gif)
+![Dog Snoop GIF](./toilet.gif)
